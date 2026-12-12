@@ -39,6 +39,7 @@ commit and push them, then run the update command on each device.
 - `infuse-metadata-season`: Rename TV and anime files for Infuse matching.
 - `italian-english-translator`: Translate between Italian and English.
 - `markdown-to-pdf-export`: Export Markdown with a compact Pandoc/XeLaTeX profile.
+- `megacooking`: Go full super-overlord mode on a build, game, or tough engineering task with parallel candidates, adversarial swarming, invariant checks, and strict empirical verification.
 - `playwright-cli`: Automate a browser when Playwright CLI is explicitly requested.
 - `skill-usage`: Count how often each installed skill is used, from local Claude Code and Codex transcripts, and suggest a cleanup.
 - `ste-writer`: Write technical English in a simplified, controlled style inspired by [ASD-STE100](https://www.asd-ste100.org/).

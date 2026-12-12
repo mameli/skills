@@ -1,0 +1,5 @@
+interface:
+  display_name: "Megacooking"
+  short_description: "Super Overlord Protocol: parallel candidates, adversarial swarming, invariants, and strict verification."
+policy:
+  allow_implicit_invocation: false
