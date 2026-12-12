@@ -1,6 +1,6 @@
 ---
 name: megacooking
-description: Use when the user asks to megacook, rageprompt, or go full super-overlord mode on a build, game, or tough engineering task: parallel candidates, adversarial fuzz/stress swarming, invariant checks, property tests, profiling, and strict empirical verification.
+description: "Use when the user asks to megacook, rageprompt, or go full super-overlord mode on a build, game, or tough engineering task: parallel candidates, adversarial fuzz/stress swarming, invariant checks, property tests, profiling, and strict empirical verification."
 ---
 
 # Megacooking (Super Overlord Protocol)
