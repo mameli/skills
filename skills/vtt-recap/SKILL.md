@@ -1,5 +1,5 @@
 ---
-name: vtt-transcript-recap
+name: vtt-recap
 description: "Complete workflow for local WebVTT transcripts: clean and validate the VTT, review likely ASR errors, and produce a structured meeting recap or study document. Use only for local .vtt input."
 argument-hint: "<transcript.vtt>"
 ---

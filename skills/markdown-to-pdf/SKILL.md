@@ -1,5 +1,5 @@
 ---
-name: markdown-to-pdf-export
+name: markdown-to-pdf
 description: Export Markdown to a compact PDF using the bundled Pandoc and XeLaTeX profile.
 ---
 

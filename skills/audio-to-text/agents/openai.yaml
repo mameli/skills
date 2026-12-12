@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audio to Text"
+  short_description: "Transcribe local audio to plain text"
+  default_prompt: "Use $audio-to-text to transcribe this local audio file, defaulting to Italian unless I say English."

@@ -1,9 +1,9 @@
 ---
-name: infuse-metadata-season
-description: "Rename TV/anime seasons and episodes for Infuse matching."
+name: rename-episodes
+description: "Rename TV and anime seasons and episodes into standard media-library naming (Infuse, Plex, Jellyfin, Kodi)."
 ---
 
-# Infuse season naming
+# Rename episodes
 
 Inspect the supplied folder directly. Establish the series, season and episode mapping from the request and filenames; ask only for missing information that affects identification. Do not infer ambiguous episode order from directory listing order.
 

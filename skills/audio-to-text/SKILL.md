@@ -1,5 +1,5 @@
 ---
-name: whisper-audio-transcriber
+name: audio-to-text
 description: Transcribe local audio to plain text with whisper-cpp; default language is Italian.
 ---
 

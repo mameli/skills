@@ -33,17 +33,17 @@ commit and push them, then run the update command on each device.
 
 ## Included skills
 
+- `audio-to-text`: Transcribe local audio to plain text with whisper.cpp.
 - `editor`: Proofread or simplify prose and technical Markdown.
 - `file-to-markdown`: Convert local PDF and Office files to Markdown.
-- `infuse-metadata-season`: Rename TV and anime files for Infuse matching.
 - `italian-english-translator`: Translate between Italian and English.
-- `markdown-to-pdf-export`: Export Markdown with a compact Pandoc/XeLaTeX profile.
+- `markdown-to-pdf`: Export Markdown with a compact Pandoc/XeLaTeX profile.
 - `megacooking`: Go full super-overlord mode on a build, game, or tough engineering task with parallel candidates, adversarial swarming, invariant checks, and strict empirical verification.
 - `playwright-cli`: Automate a browser when Playwright CLI is explicitly requested.
+- `rename-episodes`: Rename TV and anime seasons and episodes into standard media-library naming (Infuse, Plex, Jellyfin, Kodi).
 - `skill-usage`: Count how often each installed skill is used, from local Claude Code and Codex transcripts, and suggest a cleanup.
 - `ste-writer`: Write technical English in a simplified, controlled style inspired by [ASD-STE100](https://www.asd-ste100.org/).
-- `vtt-transcript-recap`: Validate local VTT transcripts, review ASR corrections, and produce meeting recaps or study documents.
-- `whisper-audio-transcriber`: Transcribe local audio with whisper.cpp.
+- `vtt-recap`: Validate local VTT transcripts, review ASR corrections, and produce meeting recaps or study documents.
 - `yagni`: Apply explicit YAGNI-focused simplification to software work.
 - `youtube-to-markdown`: Convert a YouTube video into a Markdown file with metadata, chapters and transcript (captions, or Takku from the audio).
 
