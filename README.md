@@ -33,7 +33,6 @@ commit and push them, then run the update command on each device.
 
 ## Included skills
 
-- `dimmela-prompt-sync`: Safely sync Markdown prompts from dimmela-config into Handy on macOS.
 - `editor`: Proofread or simplify prose and technical Markdown.
 - `file-to-markdown`: Convert local PDF and Office files to Markdown.
 - `infuse-metadata-season`: Rename TV and anime files for Infuse matching.
